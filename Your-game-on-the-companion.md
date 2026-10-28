@@ -4,6 +4,10 @@ The companion reads your save copy, so it can show you what you have done in the
 Tab5 alike. **It never spells out what your save has not reached**: a MARK not yet earned, a grove not yet found, a
 story event still to come or a book not yet in your hands shows as not yet, and nothing more.
 
+How the game itself is played -- the world, daemons, battles and the types, MARKS and ROOTS, the INDEX, the NOTEBOOK,
+the books -- is in
+[the DAEMONS player's manual](https://github.com/CodeMusic/DAEMONS/blob/main/docs/DAEMONS-manual.pdf).
+
 A phone hosting on its own reads its own copy the same way
 ([Host on your phone](Host-on-your-phone#or-the-phone-on-its-own-c-111)), and a paired phone keeps all of it, so YOU
 and the LIBRARY open away from home too ([Away from home](Away-from-home)). Every word on these screens is a draft, as
@@ -14,7 +18,7 @@ the game's are.
 | **TODAY** | **YOUR GAME** -- where you last saved, how many MARKS you hold, your MONEY and what the CASINO has waiting for the next SYNC -- and **IN THE LIBRARY**, what waits there; each opens its place |
 | **DAEMON** | the party as the game draws it, the **INDEX**, **SOUNDINGS**, **DREAMS** and, once the book is held, **READS** |
 | **LIBRARY** | CALLOW SCHOOL, THE GUIDE, THE SUBTLE LAYER, the NOTEBOOK, the SONGBOOK and STREAM |
-| **YOU** | you as the game draws you, the save's facts, the MARKS and ROOTS, the region maps, GROVES, GAME EVENTS and **THE ROAD AHEAD** |
+| **YOU** | you as the game draws you, the save's facts, the MARKS and ROOTS, the region maps, GROVES, GAME EVENTS, **THE ROAD AHEAD** and **TRADE** ([Trading](Trading)) |
 
 ## YOU
 
@@ -83,6 +87,10 @@ A shelf of what can be read (C-145, C-156): five books, each opening as a page o
   lean:"** while they turn. Some reads are about nothing, worded the same. The companion judges each by what happens
   after and keeps the count on the DAEMON page's **READS**; it never says a read was right before it lands. The NOTEBOOK's
   **READS -> THE LOG** is the game's own, written here from your save as the game writes it. Every word DRAFT.
+- **Words under words** (C-204) -- with the book held, four of the daemon's own lines carry a second, in purple, after
+  it: what it means beneath what it says. You chose them: under "Hi! I missed you!", *I counted.*; under "Goodnight.
+  Stay near?", *Don't go far.*; under "Again! Again!", *Watch me.*; under "Five more minutes?", *Stay with me.* On the
+  boards it comes where the line was, as it goes; in the app, under it. Every word DRAFT.
 - **The NOTEBOOK** -- every page your save holds (C-125), in the game's own sections, each tapped open and laid out as
   the game's NOTEBOOK lays it. A dot marks a page you have not yet read in the game; an open page says where it was
   found. A page the game writes from your save each time you open it there says so, rather than guessing. **A page that
@@ -123,6 +131,9 @@ CONTENT ONLY or CONTEXT ONLY, its hours, its seasons, NOT AT or NOT IN, or NOT I
 **The cards in their colours** (C-186): in the app, an INDEX card is the whole card -- number, types and their
 colours, height and weight, both editions' entries, NATIVE, OPUS's margins -- and it takes its colour as your save comes
 to understand that kind of daemon. Until then it stays grey.
+
+**On the T-Watch Ultra**, THE INDEX is first in BOOKS (C-199): every daemon your save has met, its picture, kind and
+entry, and LISTEN -- kept on the watch's card, so it opens with no network ([The T-Watch Ultra](The-T-Watch-Ultra)).
 
 ## SOUNDINGS
 
