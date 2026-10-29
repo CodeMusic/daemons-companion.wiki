@@ -108,7 +108,13 @@ A shelf of what can be read (C-145, C-156), each book opening as a page of its o
   **THE DAY'S CARD** (the same all day, kept beside the day's answer in the journal), **DRAW A CARD** whenever you want
   one -- one each, with a friend -- and **PAST · PRESENT · FUTURE**. In the book and on the watches' BOOKS. A card points
   you toward something to notice; it never says what will happen. Every word DRAFT.
-- **Words under words** (C-204) -- with the book held, four of the daemon's own lines carry a second, in purple, after
+- **Late at night** -- some say their daemon is not quite itself in the small hours: a shimmer that was not there, a
+  shadow that is not there, a routine that is in no list. The companion does not explain it, and neither does this page.
+- **A third book?** -- there is talk of one among the LIBRARY's books, a grimoire with cards of its own, said to bend
+  the rules the other two keep, and of a day in October that is stranger with it than without. What is said of it, and
+  the real history behind it: [THE HERMETIC LAYER](https://github.com/CodeMusic/DAEMONS/wiki/The-Hermetic-Layer), on
+  the DAEMONS wiki.
+- **Words under words** (C-204) -- with THE SUBTLE LAYER held, four of the daemon's own lines carry a second, in purple, after
   it: what it means beneath what it says. You chose them: under "Hi! I missed you!", *I counted.*; under "Goodnight.
   Stay near?", *Don't go far.*; under "Again! Again!", *Watch me.*; under "Five more minutes?", *Stay with me.* On the
   boards it comes where the line was, as it goes; in the app, under it. Every word DRAFT.
