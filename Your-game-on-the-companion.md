@@ -17,7 +17,7 @@ the game's are.
 |---|---|
 | **TODAY** | **YOUR GAME** -- where you last saved, how many MARKS you hold, your MONEY and what the CASINO has waiting for the next SYNC -- and **IN THE LIBRARY**, what waits there; each opens its place |
 | **DAEMON** | the party as the game draws it, the **INDEX**, **SOUNDINGS**, **DREAMS** and, once the book is held, **READS** |
-| **LIBRARY** | CALLOW SCHOOL, THE GUIDE, THE SUBTLE LAYER, the NOTEBOOK, the SONGBOOK and STREAM |
+| **LIBRARY** | THE PLAYER'S MANUAL, CALLOW SCHOOL, THE GUIDE, THE SUBTLE LAYER, the NOTEBOOK, the SONGBOOK and STREAM |
 | **YOU** | you as the game draws you, the save's facts, the MARKS and ROOTS, the region maps, GROVES, GAME EVENTS, **THE ROAD AHEAD** and **TRADE** ([Trading](Trading)) |
 
 ## YOU
@@ -64,8 +64,14 @@ not named; **?** means the save cannot say.
 
 ## The LIBRARY
 
-A shelf of what can be read (C-145, C-156): five books, each opening as a page of its own.
+A shelf of what can be read (C-145, C-156), each book opening as a page of its own.
 
+- **THE PLAYER'S MANUAL** (C-233) -- first on the shelf, for everyone: DAEMONS' own manual (the PDF in DAEMONS' `docs/`,
+  rebuilt at every release), every way to play and how it all works, telling how and never where. On the iPhone and
+  iPad it is fetched from DAEMONS on GitHub as published, kept on the device (so it opens away from home and offline),
+  fetched again when a newer one is out, and read in the app's own page, scrolled and pinched as any PDF; **Share**
+  keeps it in Books or Files. On the site it opens in the page, or in a tab of its own. None of it is in this
+  repository.
 - **CALLOW SCHOOL** (C-129) -- your **DIPLOMA** in the game's certificate words, with your best mark and its letter;
   without one, how many times you have sat the paper and your best. The seven floors, each opening its syllabus and its
   board once you have stood on it (greyed and closed until then). And **THE PAPER, TO SIT AGAIN**: the whole paper, a
@@ -88,6 +94,20 @@ A shelf of what can be read (C-145, C-156): five books, each opening as a page o
   lean:"** while they turn. Some reads are about nothing, worded the same. The companion judges each by what happens
   after and keeps the count on the DAEMON page's **READS**; it never says a read was right before it lands. The NOTEBOOK's
   **READS -> THE LOG** is the game's own, written here from your save as the game writes it. Every word DRAFT.
+- **ASK THE SUBTLE LAYER** (C-229, C-230) -- the GUIDE answers as REASON would; THE SUBTLE LAYER as INSTINCT would. In
+  the book (the LIBRARY) and on the Ultra's BOOKS: **ASK** -- a line from its nearest page, then a question back, faint, as
+  the book prints its asking voice; **TWO VOICES** -- say a thing, and it only asks what it means; **TODAY'S QUESTION** --
+  one a day, set in the day's centre, word and note, and what you answer is kept in its journal with the day and the
+  centre. Typed, or held and spoken; read aloud where the voice is. On a phone alone the line is the book's own sentence;
+  with the hub, its module may say it in its own words. The GUIDE, for its part, ends some answers on the day's virtue
+  over its shadow. Every word DRAFT.
+- **THE SUBTLE LAYER's cards** (C-232) -- twenty-two, our own arcana, each with two faces on the book's purple: **REASON**,
+  a circuit board under green with a daemon of the mainland (where the game teaches computer science and machine
+  learning), and **INSTINCT**, a living net under gold with a daemon of the islands (where it teaches the mind) -- a
+  keyword at the top, a phrase under the daemon; now and then a **shiny** one, its colours inverted, a gold foil edge.
+  **THE DAY'S CARD** (the same all day, kept beside the day's answer in the journal), **DRAW A CARD** whenever you want
+  one -- one each, with a friend -- and **PAST · PRESENT · FUTURE**. In the book and on the watches' BOOKS. A card points
+  you toward something to notice; it never says what will happen. Every word DRAFT.
 - **Words under words** (C-204) -- with the book held, four of the daemon's own lines carry a second, in purple, after
   it: what it means beneath what it says. You chose them: under "Hi! I missed you!", *I counted.*; under "Goodnight.
   Stay near?", *Don't go far.*; under "Again! Again!", *Watch me.*; under "Five more minutes?", *Stay with me.* On the
